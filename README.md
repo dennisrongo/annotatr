@@ -1,225 +1,130 @@
 <p align="center">
-  <img src="docs/assets/hero.png" alt="Annotatr — draw arrows, boxes, and notes right on your screen, live while you record" width="820">
+  <a href="https://dennisrongo.github.io/annotatr/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/readme/hero-dark.webp">
+      <img src="docs/readme/hero-light.webp" alt="Annotatr: arrows, boxes and notes drawn over a presentation on a live screen" width="100%">
+    </picture>
+  </a>
+</p>
+
+<h1 align="center">Annotatr</h1>
+
+<p align="center">
+  <b>Draw on your screen while you record, present or explain.</b><br>
+  Press a hotkey, point something out, and watch it fade away on its own.
 </p>
 
 <p align="center">
-  <a href="https://dennisrongo.github.io/annotatr/"><b>Website</b></a> ·
-  <a href="https://github.com/dennisrongo/annotatr/releases">Releases</a> ·
-  <a href="https://dennisrongo.github.io/annotatr/">Live demo</a>
+  <a href="https://github.com/dennisrongo/annotatr/releases/latest"><img alt="Download Annotatr" src="https://img.shields.io/badge/Download_for_macOS_and_Windows-0A84FF?style=for-the-badge"></a>
+  <a href="https://dennisrongo.github.io/annotatr/"><img alt="Try the live demo" src="https://img.shields.io/badge/Try_the_live_demo-FF453A?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <img alt="Platforms — macOS, Windows, Linux" src="https://img.shields.io/badge/platforms-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-1d1d1f?style=flat-square">
-  <img alt="Built with Tauri 2" src="https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white">
-  <img alt="React 18 + TypeScript" src="https://img.shields.io/badge/React%2018-TypeScript-149ECA?style=flat-square&logo=react&logoColor=white">
-  <img alt="License — MIT" src="https://img.shields.io/badge/license-MIT-22c55e?style=flat-square">
+  <a href="https://github.com/dennisrongo/annotatr/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/dennisrongo/annotatr?label=release&color=2ea043"></a>
+  <img alt="macOS, Windows and Linux" src="https://img.shields.io/badge/macOS_%C2%B7_Windows_%C2%B7_Linux-555555">
+  <img alt="Built with Tauri 2 and Rust" src="https://img.shields.io/badge/Tauri_2-Rust-24C8DB?logo=tauri&logoColor=white">
+  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2ea043">
 </p>
 
-A cross-platform screen annotation overlay tool that lets you draw arrows, circles, boxes, freehand strokes, highlights, and text on your screen in real-time — perfect for tutorials, presentations, and screen recordings with any capture software (OBS, Loom, Zoom, etc.).
+<p align="center">
+  <a href="https://dennisrongo.github.io/annotatr/">Website</a> ·
+  <a href="#get-started">Get started</a> ·
+  <a href="#shortcuts">Shortcuts</a> ·
+  <a href="docs/DEVELOPMENT.md">Development</a> ·
+  <a href="https://github.com/dennisrongo/annotatr/releases">Releases</a>
+</p>
 
-<table align="center">
+<br>
+
+<p align="center">
+  <img src="docs/readme/demo.webp" alt="Drawing arrows, boxes and text over an app with Annotatr" width="820">
+</p>
+
+## Why
+
+Showing beats telling, but most drawing tools make you stop, switch windows and clean up afterwards. Annotatr draws straight over whatever is on screen. It works with any recorder or call (OBS, Loom, Zoom), because the marks are simply on your screen.
+
+## What you get
+
+- **Eight drawing tools.** Arrow, line, box, circle, diamond, freehand, highlighter and text.
+- **Marks that clean up after themselves.** Shapes fade out after the time you set, or stay until you clear them.
+- **Two looks.** Clean strokes, or a hand-drawn style.
+- **A toolbar that keeps out of the way.** It doesn't take focus from the app you are showing. Drag it anywhere, make it small, or turn its opacity down.
+- **Second thoughts welcome.** Undo, or switch to edit mode to move, restyle or delete a shape you already drew.
+- **Every screen.** The overlay follows your cursor from monitor to monitor and stays sharp on high-density displays.
+
+<table>
   <tr>
-    <td align="center" width="50%">
-      <img src="docs/assets/overlay-classic.png" alt="Clean classic-style annotations drawn over an app" width="420"><br>
-      <sub><b>Classic</b> — clean strokes</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="docs/assets/overlay-sketchy.png" alt="Hand-drawn sketchy-style annotations drawn over an app" width="420"><br>
-      <sub><b>Sketchy</b> — hand-drawn, powered by rough.js</sub>
-    </td>
+    <td align="center" width="50%"><img src="docs/readme/classic.webp" alt="Classic style: clean arrows, boxes and circles on a slide"></td>
+    <td align="center" width="50%"><img src="docs/readme/sketchy.webp" alt="Sketchy style: the same shapes with a hand-drawn line"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Classic</b><br><sub>Clean strokes</sub></td>
+    <td align="center"><b>Sketchy</b><br><sub>Hand-drawn, with <a href="https://roughjs.com/">rough.js</a></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/readme/chart.webp" alt="A box, an arrow and a circle pointing out numbers on a dashboard"></td>
+    <td align="center" width="50%"><img src="docs/readme/settings.webp" alt="The settings window"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Over any app</b><br><sub>Dashboards, slides, code, video calls</sub></td>
+    <td align="center"><b>Yours to set up</b><br><sub>Colors for each tool, sizes, fade time, shortcuts, light or dark</sub></td>
   </tr>
 </table>
 
-<p align="center"><em>Summon the toolbar with a hotkey, draw live over any app, and let shapes fade away on their own — <a href="https://dennisrongo.github.io/annotatr/">try the live demo</a>.</em></p>
+## Get started
 
-## Features
-
-- **6 Drawing Tools**: Arrow, Circle, Box, Freehand, Highlighter, and Text
-- **Two Shape Styles**: Classic clean strokes, or a hand-drawn Excalidraw-like "Sketchy" look (powered by rough.js)
-- **Floating Toolbar**: Compact draggable strip with tool buttons, color swatch, undo, and clear — summoned by a global hotkey without stealing focus from the app you're recording
-- **Global Hotkeys**: Configurable shortcuts for the toolbar and every tool, with system-conflict detection
-- **Auto-Fade**: Shapes fade out smoothly after a configurable duration, leaving the screen clean
-- **Shape Editing**: Toggle edit mode to click any shape and change its color, thickness, or font size — or delete it
-- **Per-Tool Customization**: Independent color for each tool, adjustable line thickness and font size
-- **Multi-Monitor Support**: The overlay follows your cursor's monitor; shapes stay confined to the monitor they were drawn on
-- **Retina/HiDPI Aware**: Crisp rendering on high-density displays
-- **Settings Import/Export**: Back up your configuration as JSON or move it between machines
-- **Cross-Platform**: Windows, macOS, and Linux
-
-## Prerequisites
-
-- **Node.js** (v18 or higher) - [Download](https://nodejs.org/)
-- **Rust** - [Install via rustup](https://rustup.rs/)
-- **Platform-specific build tools**:
-  - **macOS**: Xcode Command Line Tools (`xcode-select --install`)
-  - **Windows**: Microsoft C++ Build Tools
-  - **Linux**: Refer to your distro's documentation for WebKit2GTK dependencies
-
-## Quick Start
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/dennisrongo/annotatr.git
-   cd annotatr
-   ```
-
-2. Run the initialization script:
-   ```bash
-   ./init.sh
-   ```
-
-   This checks prerequisites, installs dependencies, and starts the development server.
-
-   Or manually:
-
-   ```bash
-   npm install
-   npm run tauri:dev
-   ```
-
-## Usage
-
-### Drawing
-
-1. **Summon the toolbar**: press `Ctrl+Shift+D`. The floating strip appears without taking focus from your current app.
-2. **Pick a tool**: click a toolbar button or press the tool's global hotkey — this activates the drawing overlay.
-3. **Draw**: click and drag to create shapes. A live preview follows your cursor.
-   - **Text**: click to place the cursor, type (Shift+Enter for new lines), press Enter to commit.
-4. **Done**: press `Escape` to dismiss the overlay, or `Ctrl+Shift+D` to toggle the toolbar away. Shapes fade out on their own after the configured duration.
-
-### Toolbar
+1. Get the installer from the [latest release](https://github.com/dennisrongo/annotatr/releases/latest): the `.dmg` for macOS (Intel and Apple silicon) or the `setup.exe` for Windows. On Linux, [build it from source](docs/DEVELOPMENT.md).
+2. Press <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>D</kbd> to bring up the toolbar.
+3. Pick a tool and draw. For text, click, type, and press <kbd>Enter</kbd>.
+4. Press <kbd>Esc</kbd> when you are done.
 
 <p align="center">
-  <img src="docs/assets/toolbar.png" alt="Annotatr's floating toolbar: six drawing tools, color swatch, undo, clear, settings, and quit" width="560">
+  <img src="docs/readme/toolbar.webp" alt="The Annotatr toolbar with its drawing tools, color, undo and clear" width="640">
 </p>
 
-- **Drag** the `⋮⋮` handle (or the strip background) to move it; the position is remembered
-- **Color swatch** changes the active tool's color on the fly
-- **↩ / ✕** undo the last shape or clear all shapes
-- **⚙** opens the Settings window, **⏻** quits the app
-- Set the strip's opacity in Settings, or park it off-screen to keep it out of recordings
+New versions show up in the Settings window, ready to install with one click.
 
-### While the Overlay Is Active
+## Shortcuts
+
+These work from any app, and you can change every one of them in Settings. Annotatr warns you when a combination is already taken.
+
+| Tool | Shortcut | | Tool | Shortcut |
+| --- | --- | --- | --- | --- |
+| Show or hide the toolbar | `Ctrl+Shift+D` | | Diamond | `Ctrl+Shift+G` |
+| Arrow | `Ctrl+Shift+A` | | Freehand | `Ctrl+Shift+F` |
+| Line | `Ctrl+Shift+L` | | Highlighter | `Ctrl+Shift+H` |
+| Circle | `Ctrl+Shift+C` | | Text | `Ctrl+Shift+T` |
+| Box | `Ctrl+Shift+B` | | | |
+
+While you are drawing (use `Cmd` in place of `Ctrl` on a Mac if you like):
 
 | Action | Shortcut |
-|--------|----------|
-| Cancel in-progress shape / dismiss overlay | `Escape` |
-| Undo last shape | `Ctrl/Cmd+Z` |
-| Clear all shapes | `Ctrl/Cmd+Shift+X` |
-| Toggle edit mode (click a shape to restyle or delete it) | `Ctrl/Cmd+E` |
+| --- | --- |
+| Undo the last shape | `Ctrl+Z` |
+| Clear everything | `Ctrl+Shift+X` |
+| Turn edit mode on or off | `Ctrl+E` |
+| Cancel the shape, or close the overlay | `Esc` |
 
-### Settings
-
-<p align="center">
-  <img src="docs/assets/settings.png" alt="Annotatr's settings window with native macOS chrome, showing the Drawing tab" width="640">
-</p>
-
-The Settings window (gear icon on the toolbar) is organized into tabs:
-
-- **Drawing**: shape style (Classic / Sketchy), line thickness, font size, fade duration, toolbar opacity
-- **Shortcuts**: rebind any global hotkey; warns about combos already used by the OS
-- **Colors**: per-tool color from presets or a custom picker
-- **Advanced**: arrow head style (filled / open / double-headed), settings export/import, reset to defaults
-
-All changes save automatically and apply immediately.
-
-## Default Hotkeys
-
-| Action | Hotkey |
-|--------|--------|
-| Toggle Toolbar | `Ctrl+Shift+D` |
-| Arrow Tool | `Ctrl+Shift+A` |
-| Circle Tool | `Ctrl+Shift+C` |
-| Box Tool | `Ctrl+Shift+B` |
-| Freehand Tool | `Ctrl+Shift+F` |
-| Highlighter Tool | `Ctrl+Shift+H` |
-| Text Tool | `Ctrl+Shift+T` |
-
-## Development
-
-### Project Structure
-
-```
-annotatr/
-├── src/                  # Frontend (React + TypeScript)
-│   ├── main.tsx          # Settings window entry
-│   ├── panel-main.tsx    # Floating toolbar entry
-│   ├── overlay-entry.tsx # Drawing overlay entry
-│   ├── App.tsx           # Settings window UI
-│   ├── components/       # Overlay and Toolbar components
-│   ├── lib/              # Drawing, storage, and shape-editing utilities
-│   └── types/            # Shared shape/type definitions
-├── src-tauri/            # Backend (Rust, Tauri 2)
-│   ├── src/              # Window management, hotkeys, persistence
-│   └── Cargo.toml        # Rust dependencies
-├── init.sh               # Development setup script
-└── README.md             # This file
-```
-
-The app runs as three Tauri windows: the **settings window**, the **floating toolbar**, and a transparent fullscreen **overlay** where shapes are drawn.
-
-### Available Scripts
-
-- `npm run tauri:dev` - Start the app in development mode
-- `npm run tauri:build` - Build production binaries
-- `npm run dev` / `npm run build` - Frontend-only Vite dev server / build
-
-### Building for Production
+## Build it yourself
 
 ```bash
-npm run tauri:build
+git clone https://github.com/dennisrongo/annotatr.git
+cd annotatr
+npm install
+npm run tauri:dev
 ```
 
-Built binaries land in `src-tauri/target/release/bundle/`. This is an **unsigned** build for local testing — Gatekeeper will warn other users it's from an unidentified developer.
+You need Node.js 18 or newer and Rust. [Development](docs/DEVELOPMENT.md) has the tools for each system, the project layout and local builds. [Releasing](docs/RELEASE.md) covers signing, notarization and auto-updates.
 
-> Auto-update artifacts are enabled (`bundle.createUpdaterArtifacts`), so `tauri build` needs the updater signing key in the environment (`TAURI_SIGNING_PRIVATE_KEY`). The release script below sets this for you; for a quick local build without it, temporarily set `createUpdaterArtifacts` to `false`.
-
-### Distributing a Signed & Notarized macOS DMG
-
-To produce a universal (Intel + Apple Silicon) DMG that opens cleanly on any Mac — and that existing installs can auto-update to — you need an Apple Developer account with a **Developer ID Application** certificate in your keychain.
-
-1. **Create an app-specific password** at [appleid.apple.com](https://appleid.apple.com) → *Sign-In and Security → App-Specific Passwords* (this is **not** your Apple ID login password).
-
-2. **Add your credentials** — copy the template and fill it in:
-
-   ```bash
-   cp .env.release.example .env.release
-   ```
-
-   `.env.release` is gitignored; never commit it. List your signing identities with `security find-identity -v -p codesigning`, and generate the one-time updater key with `npx tauri signer generate -w ~/.tauri/annotatr-updater.key -p "" --ci` (**back this key up** — losing it breaks auto-update for installed copies).
-
-3. **Build, sign, notarize, and publish:**
-
-   ```bash
-   ./scripts/release-mac.sh            # signed/notarized DMG + latest.json, locally
-   ./scripts/release-mac.sh --publish  # also create/upload the GitHub release
-   ```
-
-   The script builds universal, signs with the hardened runtime, notarizes + staples, generates the per-arch `latest.json` updater manifest, and (with `--publish`) creates the GitHub release. The distributable DMG is e.g. `…/bundle/dmg/Annotatr_0.1.0_universal.dmg`.
-
-**Auto-updates:** the Settings window checks `https://github.com/dennisrongo/annotatr/releases/latest/download/latest.json` on launch and shows an "Update & restart" banner when a newer signed build is available. To ship one, bump the version in `package.json`, `src-tauri/Cargo.toml`, and `src-tauri/tauri.conf.json`, then run `./scripts/release-mac.sh --publish`. The repo must stay **public** for the endpoint and DMG links to resolve. See [docs/RELEASE.md](docs/RELEASE.md) for the full runbook.
-
-> **Note:** Annotatr uses macOS private APIs for its transparent overlay (`macOSPrivateApi`), so it is distributed via Developer ID + notarization rather than the Mac App Store.
-
-## Technology Stack
-
-- **Frontend**: React 18 with TypeScript (Vite)
-- **Sketchy rendering**: [rough.js](https://roughjs.com/)
-- **Backend**: Tauri 2 (Rust)
-- **Storage**: Tauri persistent storage (settings survive restarts)
+Ideas, bugs and pull requests are welcome: [open an issue](https://github.com/dennisrongo/annotatr/issues).
 
 ## License
 
 MIT
 
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## Support
-
-For issues, questions, or suggestions, please open an issue on GitHub.
-
 ---
 
-Made with ❤️ for screen recording enthusiasts by [Dennis Rongo](https://dennisrongo.com)
+<p align="center">
+  Made by <a href="https://dennisrongo.com">Dennis Rongo</a> · <a href="https://www.youtube.com/@codingmenace">YouTube</a>
+</p>
