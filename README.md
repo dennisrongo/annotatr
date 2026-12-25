@@ -23,7 +23,7 @@
   <a href="https://github.com/dennisrongo/annotatr/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/dennisrongo/annotatr?label=release&color=2ea043"></a>
   <img alt="macOS, Windows and Linux" src="https://img.shields.io/badge/macOS_%C2%B7_Windows_%C2%B7_Linux-555555">
   <img alt="Built with Tauri 2 and Rust" src="https://img.shields.io/badge/Tauri_2-Rust-24C8DB?logo=tauri&logoColor=white">
-  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2ea043">
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2ea043"></a>
 </p>
 
 <p align="center">
@@ -121,7 +121,7 @@ Ideas, bugs and pull requests are welcome: [open an issue](https://github.com/de
 
 ## License
 
-MIT
+[MIT](LICENSE)
 
 ---
 
